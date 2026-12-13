@@ -1,3 +1,10 @@
+# THIS REPOSITORY IS ARCHIVED
+I have found out that people using the template provided actually makes laying them out _more_ difficult, not less. Additionally, it's better if you are not thinking about layout while writing your article, as the layout should serve the contents rather than the other way around.
+
+If you still want to write your article in typst, please consider writing a plain typst file with no specific TWISTER package for the formatting.
+
+If your article by its very nature contains a lot of formatting as a gimmick, please reach out to me (or whoever the current TWISTER layout person is) to discuss how to do that.
+
 # redaccie-twister
 A template for writing TWISTER articles in typst.
 
